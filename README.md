@@ -29,3 +29,7 @@ python ajazz_tray.pyw --once
 A shortcut named `AJAZZ Battery Tray` has been added to the Startup folder (`Win+R` → `shell:startup`).
 It launches `pythonw.exe "D:\ajazz-battery-tray\ajazz_tray.pyw"` at sign-in.
 To disable autostart, delete that shortcut from the Startup folder.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
